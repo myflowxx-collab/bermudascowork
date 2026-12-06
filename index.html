@@ -340,7 +340,7 @@ footer .logo{color:var(--blanco);font-size:1.05rem}
     </div>
   </div>
   <div class="hero-foto">
-    <img src="img/foto_21.jpg" alt="Mesa de reuniones blanca con seis sillas en un espacio luminoso">
+    <img src="foto_21.jpg" alt="Mesa de reuniones blanca con seis sillas en un espacio luminoso">
     <div class="precio-flotante">
       <small>Jornada completa</small>
       <b>150<sup>€</sup></b> <span>· 8 horas</span>
@@ -369,22 +369,22 @@ footer .logo{color:var(--blanco);font-size:1.05rem}
     </div>
     <div class="usos">
       <article class="uso revela" tabindex="0">
-        <img src="img/foto_48.jpg" alt="" loading="lazy">
+        <img src="foto_48.jpg" alt="" loading="lazy">
         <span class="num">01</span>
         <div class="info"><h3>Reuniones</h3><p>Mesa amplia para hasta 6 personas sentadas y pantalla para presentar.</p></div>
       </article>
       <article class="uso revela d1" tabindex="0">
-        <img src="img/foto_07.jpg" alt="" loading="lazy">
+        <img src="foto_07.jpg" alt="" loading="lazy">
         <span class="num">02</span>
         <div class="info"><h3>Coworking en equipo</h3><p>Un día de trabajo concentrado con tu equipo, fuera de la oficina.</p></div>
       </article>
       <article class="uso revela d2" tabindex="0">
-        <img src="img/foto_22.jpg" alt="" loading="lazy">
+        <img src="foto_22.jpg" alt="" loading="lazy">
         <span class="num">03</span>
         <div class="info"><h3>Ponencias y charlas</h3><p>Presenta en la TV desde tu portátil: charlas, formaciones y workshops.</p></div>
       </article>
       <article class="uso revela d3" tabindex="0">
-        <img src="img/foto_40.jpg" alt="" loading="lazy">
+        <img src="foto_40.jpg" alt="" loading="lazy">
         <span class="num">04</span>
         <div class="info"><h3>Clientes y entrevistas</h3><p>Un lugar cuidado y tranquilo para recibir a clientes o candidatos.</p></div>
       </article>
@@ -408,7 +408,7 @@ footer .logo{color:var(--blanco);font-size:1.05rem}
     </div>
     <div class="revela d1">
       <div class="escena-tv" id="escenaTv">
-        <img src="img/foto_22.jpg" alt="Zona con TV de pared para dar ponencias y presentaciones" loading="lazy">
+        <img src="foto_22.jpg" alt="Zona con TV de pared para dar ponencias y presentaciones" loading="lazy">
         <div class="pantalla" id="pantalla" aria-hidden="true">
           <span class="tag">TU PRESENTACIÓN</span>
           <div class="diap on"><b>Ponencias</b><span>Comparte tus ideas en grande</span></div>
@@ -609,7 +609,7 @@ footer .logo{color:var(--blanco);font-size:1.05rem}
 
 <!-- CTA final -->
 <section class="seccion cta-final">
-  <div class="fondo-foto"><img src="img/foto_07.jpg" alt="" loading="lazy"></div>
+  <div class="fondo-foto"><img src="foto_07.jpg" alt="" loading="lazy"></div>
   <div class="contenedor">
     <span class="eyebrow revela">Reserva hoy</span>
     <h2 class="revela d1">Tu próxima reunión empieza aquí.</h2>
@@ -772,12 +772,12 @@ const minis = document.getElementById("miniaturas");
 FOTOS.forEach(([n,t], i) => {
   const d = document.createElement("div");
   d.className = "diapo";
-  d.innerHTML = `<div class="fondo" style="background-image:url(img/mini/foto_${n}.jpg)"></div><img src="img/foto_${n}.jpg" alt="${t}" ${i>1?'loading="lazy"':''} draggable="false">`;
+  d.innerHTML = `<div class="fondo" style="background-image:url(foto_${n}.jpg)"></div><img src="foto_${n}.jpg" alt="${t}" ${i>1?'loading="lazy"':''} draggable="false">`;
   d.querySelector("img").addEventListener("click", () => { if (!arrastrado) abrirVisor(); });
   pista.appendChild(d);
   const b = document.createElement("button");
   b.setAttribute("aria-label", "Ver foto " + (i+1) + ": " + t);
-  b.innerHTML = `<img src="img/mini/foto_${n}.jpg" alt="" loading="lazy">`;
+  b.innerHTML = `<img src="foto_${n}.jpg" alt="" loading="lazy">`;
   b.addEventListener("click", () => ir(i));
   minis.appendChild(b);
 });
@@ -823,7 +823,7 @@ const visor = document.getElementById("visor"), visorImg = document.getElementBy
 function pintarVisor(){
   visorImg.style.opacity = 0;
   setTimeout(() => {
-    visorImg.src = `img/foto_${FOTOS[actual][0]}.jpg`;
+    visorImg.src = `foto_${FOTOS[actual][0]}.jpg`;
     visorImg.alt = FOTOS[actual][1];
     visorTexto.textContent = `${FOTOS[actual][1]} · ${actual+1} / ${FOTOS.length}`;
     visorImg.onload = () => visorImg.style.opacity = 1;
